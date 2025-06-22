@@ -605,4 +605,4 @@ If you're upgrading from the Flask version:
 - ✅ Environment variables remain the same
 - ⚡ Performance improved by 25-40%
 
-For more information, see the main [API_README.md](API_README.md) for API usage details.
+For more information, see the main [API Reference](https://github.com/travisvn/chatterbox-tts-api/wiki/API-Reference) for API usage details.
