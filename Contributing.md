@@ -77,17 +77,17 @@ There are many ways you can help improve this project:
 
 ## Reporting Issues
 
-- Search existing [issues](../../issues) before submitting a new one.
+- Search existing [issues](https://github.com/travisvn/chatterbox-tts-api/issues) before submitting a new one.
 - Provide as much information as possible (steps to reproduce, logs, environment info).
 - Use clear titles and descriptive explanations.
 
 ## Feature Requests
 
-- Open a new [issue](../../issues/new) and select the “Feature Request” template, if available.
+- Open a new [issue](https://github.com/travisvn/chatterbox-tts-api/issues/new) and select the “Feature Request” template, if available.
 - Clearly describe the feature, its motivation, and possible use cases.
 
 
 ## Community & Support
 
-- For help, open an [issue](../../issues) or start a [discussion](../../discussions).
-- You can also reach out via [Discussions](../../discussions) for feature ideas or general questions.
+- For help, open an [issue](https://github.com/travisvn/chatterbox-tts-api/issues) or start a [discussion](https://github.com/travisvn/chatterbox-tts-api/discussions).
+- You can also reach out via [Discussions](https://github.com/travisvn/chatterbox-tts-api/discussions) for feature ideas or general questions.
